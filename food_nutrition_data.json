@@ -1,0 +1,308 @@
+{
+  "apple_pie": {
+    "calories": 296,
+    "protein_g": 2.4,
+    "carbohydrates_g": 42,
+    "fat_g": 14,
+    "fiber_g": 2.4,
+    "vitamins": ["Vitamin C"],
+    "minerals": ["Iron", "Potassium"]
+  },
+  "Baked Potato": {
+    "calories": 161,
+    "protein_g": 4.3,
+    "carbohydrates_g": 37,
+    "fat_g": 0.2,
+    "fiber_g": 3.8,
+    "vitamins": ["Vitamin B6", "Vitamin C"],
+    "minerals": ["Potassium", "Magnesium"]
+  },
+  "burger": {
+    "calories": 354,
+    "protein_g": 17,
+    "carbohydrates_g": 29,
+    "fat_g": 17,
+    "fiber_g": 2,
+    "vitamins": ["Vitamin B12"],
+    "minerals": ["Iron", "Zinc"]
+  },
+  "butter_naan": {
+    "calories": 260,
+    "protein_g": 7,
+    "carbohydrates_g": 42,
+    "fat_g": 8,
+    "fiber_g": 2,
+    "vitamins": ["Vitamin B1"],
+    "minerals": ["Iron", "Calcium"]
+  },
+  "chai": {
+    "calories": 90,
+    "protein_g": 3,
+    "carbohydrates_g": 10,
+    "fat_g": 4,
+    "fiber_g": 0,
+    "vitamins": ["Vitamin B2"],
+    "minerals": ["Calcium"]
+  },
+  "chapati": {
+    "calories": 120,
+    "protein_g": 3,
+    "carbohydrates_g": 18,
+    "fat_g": 3,
+    "fiber_g": 3,
+    "vitamins": ["Vitamin B3"],
+    "minerals": ["Iron", "Magnesium"]
+  },
+  "cheesecake": {
+    "calories": 401,
+    "protein_g": 7,
+    "carbohydrates_g": 32,
+    "fat_g": 28,
+    "fiber_g": 1,
+    "vitamins": ["Vitamin A"],
+    "minerals": ["Calcium", "Phosphorus"]
+  },
+  "chicken_curry": {
+    "calories": 320,
+    "protein_g": 25,
+    "carbohydrates_g": 6,
+    "fat_g": 22,
+    "fiber_g": 2,
+    "vitamins": ["Vitamin B6", "Vitamin B12"],
+    "minerals": ["Iron", "Zinc"]
+  },
+  "chole_bhature": {
+    "calories": 430,
+    "protein_g": 12,
+    "carbohydrates_g": 55,
+    "fat_g": 18,
+    "fiber_g": 10,
+    "vitamins": ["Vitamin B9"],
+    "minerals": ["Iron", "Potassium"]
+  },
+  "Crispy Chicken": {
+    "calories": 390,
+    "protein_g": 24,
+    "carbohydrates_g": 18,
+    "fat_g": 25,
+    "fiber_g": 1,
+    "vitamins": ["Vitamin B6"],
+    "minerals": ["Phosphorus", "Zinc"]
+  },
+  "dal_makhani": {
+    "calories": 280,
+    "protein_g": 12,
+    "carbohydrates_g": 24,
+    "fat_g": 16,
+    "fiber_g": 8,
+    "vitamins": ["Vitamin B9"],
+    "minerals": ["Iron", "Potassium"]
+  },
+  "dhokla": {
+    "calories": 160,
+    "protein_g": 6,
+    "carbohydrates_g": 20,
+    "fat_g": 5,
+    "fiber_g": 3,
+    "vitamins": ["Vitamin B1"],
+    "minerals": ["Calcium", "Iron"]
+  },
+  "Donut": {
+    "calories": 260,
+    "protein_g": 4,
+    "carbohydrates_g": 31,
+    "fat_g": 14,
+    "fiber_g": 1,
+    "vitamins": ["Vitamin B1"],
+    "minerals": ["Iron"]
+  },
+  "fried_rice": {
+    "calories": 330,
+    "protein_g": 7,
+    "carbohydrates_g": 45,
+    "fat_g": 12,
+    "fiber_g": 3,
+    "vitamins": ["Vitamin B3"],
+    "minerals": ["Iron", "Magnesium"]
+  },
+  "Fries": {
+    "calories": 365,
+    "protein_g": 4,
+    "carbohydrates_g": 48,
+    "fat_g": 17,
+    "fiber_g": 4,
+    "vitamins": ["Vitamin C"],
+    "minerals": ["Potassium"]
+  },
+  "Hot Dog": {
+    "calories": 290,
+    "protein_g": 11,
+    "carbohydrates_g": 24,
+    "fat_g": 18,
+    "fiber_g": 1,
+    "vitamins": ["Vitamin B12"],
+    "minerals": ["Sodium", "Iron"]
+  },
+  "ice_cream": {
+    "calories": 207,
+    "protein_g": 4,
+    "carbohydrates_g": 24,
+    "fat_g": 11,
+    "fiber_g": 0,
+    "vitamins": ["Vitamin A"],
+    "minerals": ["Calcium"]
+  },
+  "idli": {
+    "calories": 58,
+    "protein_g": 2,
+    "carbohydrates_g": 12,
+    "fat_g": 0.4,
+    "fiber_g": 1,
+    "vitamins": ["Vitamin B1"],
+    "minerals": ["Iron"]
+  },
+  "jalebi": {
+    "calories": 250,
+    "protein_g": 2,
+    "carbohydrates_g": 50,
+    "fat_g": 10,
+    "fiber_g": 0,
+    "vitamins": [],
+    "minerals": ["Iron"]
+  },
+  "kaathi_rolls": {
+    "calories": 320,
+    "protein_g": 14,
+    "carbohydrates_g": 34,
+    "fat_g": 14,
+    "fiber_g": 3,
+    "vitamins": ["Vitamin B6"],
+    "minerals": ["Iron"]
+  },
+  "kadai_paneer": {
+    "calories": 360,
+    "protein_g": 18,
+    "carbohydrates_g": 12,
+    "fat_g": 28,
+    "fiber_g": 3,
+    "vitamins": ["Vitamin A"],
+    "minerals": ["Calcium", "Phosphorus"]
+  },
+  "kulfi": {
+    "calories": 220,
+    "protein_g": 5,
+    "carbohydrates_g": 25,
+    "fat_g": 12,
+    "fiber_g": 0,
+    "vitamins": ["Vitamin A"],
+    "minerals": ["Calcium"]
+  },
+  "masala_dosa": {
+    "calories": 387,
+    "protein_g": 9,
+    "carbohydrates_g": 49,
+    "fat_g": 17,
+    "fiber_g": 4,
+    "vitamins": ["Vitamin B1"],
+    "minerals": ["Iron", "Potassium"]
+  },
+  "momos": {
+    "calories": 180,
+    "protein_g": 8,
+    "carbohydrates_g": 24,
+    "fat_g": 6,
+    "fiber_g": 2,
+    "vitamins": ["Vitamin B6"],
+    "minerals": ["Iron"]
+  },
+  "omelette": {
+    "calories": 154,
+    "protein_g": 11,
+    "carbohydrates_g": 1,
+    "fat_g": 12,
+    "fiber_g": 0,
+    "vitamins": ["Vitamin B12", "Vitamin D"],
+    "minerals": ["Iron", "Selenium"]
+  },
+  "paani_puri": {
+    "calories": 210,
+    "protein_g": 4,
+    "carbohydrates_g": 32,
+    "fat_g": 8,
+    "fiber_g": 4,
+    "vitamins": ["Vitamin C"],
+    "minerals": ["Iron"]
+  },
+  "pakode": {
+    "calories": 310,
+    "protein_g": 6,
+    "carbohydrates_g": 26,
+    "fat_g": 20,
+    "fiber_g": 5,
+    "vitamins": ["Vitamin B6"],
+    "minerals": ["Iron"]
+  },
+  "pav_bhaji": {
+    "calories": 400,
+    "protein_g": 10,
+    "carbohydrates_g": 48,
+    "fat_g": 18,
+    "fiber_g": 7,
+    "vitamins": ["Vitamin C", "Vitamin A"],
+    "minerals": ["Iron", "Potassium"]
+  },
+  "pizza": {
+    "calories": 285,
+    "protein_g": 12,
+    "carbohydrates_g": 36,
+    "fat_g": 10,
+    "fiber_g": 2,
+    "vitamins": ["Vitamin A"],
+    "minerals": ["Calcium", "Iron"]
+  },
+  "samosa": {
+    "calories": 262,
+    "protein_g": 6,
+    "carbohydrates_g": 32,
+    "fat_g": 14,
+    "fiber_g": 4,
+    "vitamins": ["Vitamin B6"],
+    "minerals": ["Iron"]
+  },
+  "Sandwich": {
+    "calories": 250,
+    "protein_g": 9,
+    "carbohydrates_g": 30,
+    "fat_g": 10,
+    "fiber_g": 4,
+    "vitamins": ["Vitamin B1"],
+    "minerals": ["Iron"]
+  },
+  "sushi": {
+    "calories": 200,
+    "protein_g": 9,
+    "carbohydrates_g": 28,
+    "fat_g": 5,
+    "fiber_g": 1,
+    "vitamins": ["Vitamin B12"],
+    "minerals": ["Iodine", "Selenium"]
+  },
+  "Taco": {
+    "calories": 226,
+    "protein_g": 9,
+    "carbohydrates_g": 21,
+    "fat_g": 13,
+    "fiber_g": 3,
+    "vitamins": ["Vitamin C"],
+    "minerals": ["Iron"]
+  },
+  "Taquito": {
+    "calories": 280,
+    "protein_g": 8,
+    "carbohydrates_g": 30,
+    "fat_g": 15,
+    "fiber_g": 2,
+    "vitamins": ["Vitamin B6"],
+    "minerals": ["Iron"]
+  }
+}
