@@ -1,0 +1,2 @@
+# Multi-Model-Food-Image-And-Nutrition-Classifier-Using-Deep-Learning
+Multi-Model Food Image and Nutrition Classifier using DL leverages CNN architectures (Custom CNN, ResNet50, VGG16) to classify food images and estimate nutritional values. Integrated with Flask and Redis for real-time predictions, it supports health insights, calorie estimation, and scalable deployment for smart dietary monitoring applications.
